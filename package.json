@@ -1,0 +1,23 @@
+{
+  "name": "pasindu-save",
+  "version": "1.0.0",
+  "description": "TikTok & Instagram Video Downloader Without Watermark",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pasindumalinsa10-del/pasindu-save.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pasindumalinsa10-del/pasindu-save/issues"
+  },
+  "homepage": "https://github.com/pasindumalinsa10-del/pasindu-save#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
